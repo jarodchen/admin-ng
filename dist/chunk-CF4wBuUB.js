@@ -1,0 +1,1 @@
+import{ui as v}from"./chunk-CUhaJ-0S.js";import{St as o}from"./main-UIQCGLOL.js";import{i as q}from"./chunk-3FtKyTZx.js";var s=`report`;var p=`summary`;function y(){let a=v(o),r=!1,e=q({domain:s,action:p,params:()=>({}),load:()=>(r=!1,a.summary()),skipCache:()=>r});return{resource:e,refresh(){r=!0,e.reload()}}}export{y as t};
