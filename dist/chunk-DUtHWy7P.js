@@ -1,0 +1,1 @@
+import{lt as N}from"./chunk-CUhaJ-0S.js";var n=new N(`MENU_REPOSITORY`);export{n as t};

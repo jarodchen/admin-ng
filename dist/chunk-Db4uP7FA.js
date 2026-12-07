@@ -1,0 +1,1 @@
+var o=`/`;async function r(e){let t=e.url;try{await e.navigateByUrl(o)}catch{}return e.url!==t?!0:(location.replace(o),!1)}export{r as t};

@@ -1,1 +1,0 @@
-import{en as Xe,zn as g}from"./chunk-6jaznRs-.js";import{in as r,p as Ce}from"./main-GVXZBXEN.js";function p(){let e=g(r),o=Xe({pageNum:1,pageSize:10});return{query:o,resource:Ce({params:o,stream:({params:r})=>e.definitions(r)})}}function W(){let e=g(r),o=Xe({pageNum:1,pageSize:10});return{query:o,resource:Ce({params:o,stream:({params:r})=>e.tasks(r)})}}export{p as n,W as t};
