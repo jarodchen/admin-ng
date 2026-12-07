@@ -1,1 +1,0 @@
-import{ui as v}from"./chunk-CUhaJ-0S.js";import{Mn as o}from"./main-DZMR2SXN.js";import{i as q}from"./chunk-DiMk-kEQ.js";var s=`report`;var p=`summary`;function y(){let a=v(o),r=!1,e=q({domain:s,action:p,params:()=>({}),load:()=>(r=!1,a.summary()),skipCache:()=>r});return{resource:e,refresh(){r=!0,e.reload()}}}export{y as t};

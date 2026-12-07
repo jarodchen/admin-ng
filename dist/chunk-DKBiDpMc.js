@@ -1,0 +1,1 @@
+var n=`/`;function o(){if(typeof document>`u`||typeof location>`u`)return n;let e=document.querySelector(`base`)?.href??new URL(n,location.href).href,t=new URL(e,location.href).pathname;return t.endsWith(`/`)?t:`${t}/`}async function r(e){let t=e.url;try{await e.navigateByUrl(n)}catch{}return e.url!==t?!0:(location.replace(o()),!1)}export{r as t};
