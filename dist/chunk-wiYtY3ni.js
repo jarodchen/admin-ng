@@ -1,0 +1,1 @@
+function n(e){let t=e.snapshot.routeConfig?.path??``;return t.endsWith(`/create`)?`create`:t.endsWith(`/view`)?`view`:`edit`}function r(e){let t=e.snapshot.paramMap.get(`id`);return t===null||!/^\d+$/.test(t)?null:Number(t)}export{r as n,n as t};

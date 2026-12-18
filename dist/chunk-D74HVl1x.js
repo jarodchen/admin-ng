@@ -1,0 +1,1 @@
+import{at as N}from"./chunk-DufBOMaf.js";var n=new N(`MENU_REPOSITORY`);export{n as t};

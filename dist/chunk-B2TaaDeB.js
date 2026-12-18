@@ -1,0 +1,1 @@
+import{t as r}from"./chunk-C86zhvaO.js";function d(i,t){return i.map(e=>{let r$1=e.children??[],o=e.meta?.title;return r({title:o?t(o):e.name??``,key:String(e.id)},r$1.length>0?{children:d(r$1,t)}:{})})}export{d as t};
