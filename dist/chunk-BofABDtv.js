@@ -1,0 +1,1 @@
+var e={production:!1,apiBaseUrl:`/api`,swaggerUrl:`/api/swagger/index.html`,imHubUrl:`/hubs/im`,mqttUrl:`ws://localhost:8083/mqtt`,mqttUser:`publisher`,mqttPass:`changeme`,devDisableAuth:!0,devFillLogin:!0,persistToken:!1,includeDemo:!0,enableWebLog:!1};export{e as t};
