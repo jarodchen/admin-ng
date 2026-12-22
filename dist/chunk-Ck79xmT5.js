@@ -1,0 +1,1 @@
+var t=`0.0.0-dev`;function _(n){let e=n?.trim();return e!==void 0&&e!==``?e:t}var o=`v${_(`0.1.0`)}`;var P=`My Site Angular`;var A=new Date().getFullYear();export{P as n,o as r,A as t};
